@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #4e2a4e;
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+/* SEARCH BOX */
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    padding: 10px 35px 10px 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-box .search-icon {
+    position: absolute;
+    right: 10px;
+    top: 9px;
+    font-size: 18px;
+    color: #555;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 50px;
+    background-color: #e861c3;
+}
+
+.hero-left {
+    flex: 1;
+    color: white;
+    padding-right: 30px;
+}
+
+.hero-left h1 {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-left p {
+    font-size: 18px;
+    font-weight: 300;
+    margin-bottom: 25px;
+}
+
+.btn {
+    padding: 14px 28px;
+    background-color: #4e2a4e;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #3a1f3a;
+}
+/* Title */
+.services-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 30px 0;
+    letter-spacing: 1px;
+}
+
+/* Grid Layout */
+.services-grid {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    padding-bottom: 40px;
+}
+
+/* Card */
+.service-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    padding-bottom: 25px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Image */
+.service-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-bottom: solid 1px #ddd;
+}
+
+/* Title inside card */
+.service-card h3 {
+    margin: 18px 0 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Paragraph */
+.service-card p {
+    font-size: 15px;
+    color: #444;
+    padding: 0 20px;
+    line-height: 1.5;
+}
+
+/* Button */
+.book-btn {
+    margin-top: 18px;
+    background: #7a1b68;
+    color: white;
+    padding: 12px 28px;
+    font-size: 15px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: #5a0e4c;
+}
+.footer {
+    background: #592b4d;
+    color: #f2e8ef;
+    padding: 50px 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-col h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer-col ul li:hover {
+    opacity: 0.7;
+}
+
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.icon {
+    font-size: 20px;
+    color:white;
+}
+
+.divider {
+    margin: 30px 0 20px;
+    border: 0;
+    height: 1px;
+    background: #ad92a3;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    font-size: 16px;
+}
+
+.social-icons span {
+    font-size: 22px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.social-icons span:hover {
+    opacity: 0.7;
+}
+
+</style>
+</head>
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="bueaty_lg2-removebg-preview.png" alt="bueaty_lg2-removebg-preview">
+        </div>
+
+        <nav class="nav-links">
+            <a href="ly.html"></a>
+        <ul>
+            <a href="Home.html">Home</a>
+            <a href="Services.html">Services</a>
+            <a href="Portfolio.html">Portfolio</a>
+            <a href="About Us.html">About Us</a>
+            <a href="Contact.html">Contact</a>
+        </ul>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search" />
+            <span class="search-icon">&#128269;</span>
+        </div>
+    </header>
+    
+
+
+    <section class="services-container">
+    <h2 class="services-title">SERVICES</h2>
+    <div class="services-grid">
+
+        <!-- Card 1 -->
+        <div class="service-card">
+            <img src="bride new.jpg" alt="bride new">
+            <h3>Bridal Makeup</h3>
+            <p>
+                An exceptional bridal makeup, hairdressing, outfit, and jewellery make
+                you look dazzling on life’s unforgettable day at the wedding.
+            </p>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card">
+            <img src="party n.jpg" alt="Party n">
+            <h3>Party Makeup</h3>
+            <p>
+                Parties play a significant role in every woman’s life. Females are over
+                the moon and pen down plans to get ready ideally.
+            </p>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card">
+            <img src="saree drap.jpg" alt="Saree Drap">
+            <h3>Saree Draping</h3>
+            <p>
+                The ethnic and most prevalent traditional wear for any Indian woman is
+                the saree. Every Indian woman loves to drape a saree.
+            </p>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+
+    
+    
+<div class="service-card"><!--  -->
+        <img src="hair brid.jpg" alt="Hair brid">
+        <h3>Hairstyling</h3>
+        <p>
+            Holding hands with a professional hairstylist is essential, whether it's a
+            wedding, party, or updating looks. A hairstylist helps you.
+        </p>
+        <button class="book-btn">BOOK NOW</button>
+    </div>
+
+    <div class="service-card">
+        <img src="bridel3.jpeg" alt="bridel3">
+        <h3>Bridal Makeup Family Package</h3>
+        <p>
+            A wedding is an extraordinary occasion and the most awaited day for any
+            individual in life. Weddings indeed trigger.
+        </p>
+        <button class="book-btn">BOOK NOW</button>
+    </div>
+
+    <div class="service-card">
+        <img src="party n2.jpg" alt="party n2">
+        <h3>Party Makeup Bulk Package</h3>
+        <p>
+            Makeup adds beauty to life and is an indispensable part of women's life.
+            Women have been more conscious about.
+        </p>
+        <button class="book-btn">BOOK NOW</button>
+    </div>
+    </div>
+
+</section>
+
+</section>
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Portfolio</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+            <h3>Services</h3>
+            <ul>
+                <li>Mission</li>
+                <li>Integrations</li>
+                <li>Features</li>
+                <li>Pricing</li>
+                <li>Industries</li>
+            </ul>
+        </div>
+
+        <!-- Other Links -->
+        <div class="footer-col">
+            <h3>Other Links</h3>
+            <ul>
+                <li>Blog</li>
+                <li>Testimonials</li>
+                <li>Privacy Policy</li>
+                <li>Cancellation and Refund</li>
+                <li>Terms of Service</li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col">
+            <h3>Contact Info</h3>
+            <ul class="contact-info">
+                <li>
+                    <span class="icon">📍</span>
+                    8-2-686/DR/9, Banjara Hills, Hyderabad,<br> Telangana 500034
+                </li>
+                <li>
+                    <span class="icon">📞</span>
+                    +91-869-011-0011
+                </li>
+                <li>
+                    <span class="icon">✉️</span>
+                    bookingmyna@gmail.com
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <hr class="divider">
+
+    <!-- Bottom Row -->
+    <div class="footer-bottom">
+        <p>© 2008–2025 Makeover booking service. All Rights Reserved</p>
+
+        <div class="social-icons">
+            <span>📷</span>
+            <span>🐦</span>
+            <span>✖️</span>
+            <span>📘</span>
+        </div>
+    </div>
+
+</footer>
+
+
+
+
+    
+</body>
+</html>

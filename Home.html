@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #4e2a4e;
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+/* SEARCH BOX */
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    padding: 10px 35px 10px 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-box .search-icon {
+    position: absolute;
+    right: 10px;
+    top: 9px;
+    font-size: 18px;
+    color: #555;
+}
+.user-img {
+            background-color: #4e2a4e;
+            overflow: hidden;
+        }
+.user-img a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 20px 35px;
+            text-decoration: none;
+            font-size: 30px;
+        }
+.user-img a:hover {
+            background-color: #2a93d5;
+        }
+/* HERO SECTION */
+.hero-section {
+      background-color: #e66ac1; /* Pink background */
+      padding: 70px 40px;
+      color: white;
+    }
+
+    .hero-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-top-right-radius: 10px;
+      border-bottom-right-radius: 10px;
+    }
+
+    .quote-btn {
+      background-color: #7a1f80;
+      color: white;
+      font-size: 18px;
+      padding: 12px 25px;
+      border-radius: 8px;
+    }
+
+    .quote-btn:hover {
+      background-color: #5a0463;
+      color: #fff;
+    }
+
+
+
+
+.signup-box {
+      max-width: 400px;
+      margin: 70px auto;
+      padding: 20px;
+    }
+.form-control {
+      border: none;
+      border-bottom: 2px solid #000;
+      border-radius: 0;
+      background-color: transparent;
+      box-shadow: none;
+    }
+.form-control:focus {
+      border-bottom: 2px solid #000;
+      background-color: transparent;
+      box-shadow: none;
+    }
+.robot-box {
+      border: 2px solid #555;
+      padding: 15px;
+      background: #d9d9d9;
+      border-radius: 4px;
+    }
+.robot-check {
+      width: 25px;
+      height: 25px;
+      border: 2px solid #444;
+      display: inline-block;
+      margin-right: 15px;
+    }
+.signup-btn {
+      background-color: #6f7df8;
+      color: white;
+      font-size: 18px;
+      padding: 10px;
+      border-radius: 8px;
+      width: 100%;
+    }
+.signup-btn:hover {
+      background-color: #5b66e0;
+    }
+/* GRID LAYOUT */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    width: 100%;
+    background-color: #e8d7ea;    
+}
+
+/* BLUE SERVICE BOX */
+.service-box {
+    background: #8dd8ef;
+    padding: 50px 20px;
+    text-align: center;
+    border: 1px solid #c4c4c4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.service-box h2 {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+    color: #000;
+}
+
+/* IMAGE BOX */
+.service-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 1px solid #ccc;
+}
+
+/* BUTTON */
+.book-btn {
+    display: inline-block;
+    background: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    color: black;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    font-weight: 500;
+}
+
+.book-btn:hover {
+    background: #e6e6e6;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-box h2 {
+        font-size: 22px;
+    }
+}
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+.why-choose {
+    background: #e26ec9;   /* pink background similar to screenshot */
+    padding: 40px 0;
+}
+
+.choose-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.choose-img img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.choose-text h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.choose-text ul {
+    padding-left: 20px;
+}
+
+.choose-text ul li {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 780px) {
+    .choose-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .choose-text ul {
+        text-align: left;
+    }
+}
+
+
+/* Main Section Background */
+.packages-section {
+    background: #e8d9e6; /* light lavender background like screenshot */
+    padding: 40px 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Left & Right Decorative Side Images */
+.pkg-left-img,
+.pkg-right-img {
+    width: 140px;
+    height: auto;
+    object-fit: contain;
+}
+
+.pkg-left-img {
+    margin-top: 40px;
+}
+
+.pkg-right-img {
+    margin-top: 80px;
+}
+
+/* Container for Cards */
+.packages-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Card Styling */
+.package-card {
+    background: #9ed8e4; /* light blue */
+    padding: 25px;
+    border-radius: 8px;
+    border: 8px solid #ffffff;
+}
+
+.package-card h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.package-card .pkg-sub {
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #222;
+}
+
+.package-card hr {
+    border: none;
+    border-top: 1px solid #ffffff;
+    margin: 15px 0;
+}
+
+.package-card .pkg-time {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.package-card .pkg-price {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.pkg-btn {
+    background: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.pkg-btn:hover {
+    background: #f1f1f1;
+}
+
+/* Responsive Mobile Layout */
+@media (max-width: 768px) {
+
+    .packages-section {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .pkg-left-img,
+    .pkg-right-img {
+        display: none; /* hide side images on mobile for better layout */
+    }
+
+    .packages-wrapper {
+        width: 90%;
+    }
+}
+
+.testimonial-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.card {
+    width: 300px;
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: left;
+    border: 1.5px solid #d4c3d4;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.stars {
+    color: #ff8a00;
+    font-size: 22px;
+    letter-spacing: 3px;
+    text-align: left;
+    margin: 10px 0;
+}
+.stars1{
+    text-align: center;
+    color: #ff8a00;
+
+}
+.title {
+    text-align: center;
+    font-size: 22px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.brand {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Profile Row */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    background: #5e72e4;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.review {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.footer {
+    background: #592b4d;
+    color: #f2e8ef;
+    padding: 50px 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-col h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer-col ul li:hover {
+    opacity: 0.7;
+}
+
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.icon {
+    font-size: 20px;
+    color:white;
+}
+
+.divider {
+    margin: 30px 0 20px;
+    border: 0;
+    height: 1px;
+    background: #ad92a3;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    font-size: 16px;
+}
+
+.social-icons span {
+    font-size: 22px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.social-icons span:hover {
+    opacity: 0.7;
+}
+</style>
+</head>
+<body>
+  <header class="navbar">
+
+        <div class="logo">
+            <img src="bueaty_lg2-removebg-preview.png" alt="bueaty_lg2-removebg-preview">
+        </div>
+
+        <nav class="nav-links">
+            <a href="ly.html"></a>
+        <ul>
+            <a href="Home.html">Home</a>
+            <a href="Services.html">Services</a>
+            <a href="Portfolio.html">Portfolio</a>
+            <a href="About Us .html">About Us</a>
+            <a href="Contact.html">Contact</a>
+        </ul>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search" />
+            <span class="search-icon">&#128269;</span>
+        </div>
+        
+        <div class="user-img">
+        <button class="btn ms-lg-3" data-bs-toggle="modal" data-bs-target="#contactModal" width="20px">
+          <img src="useUser Icon.WEBP File.webp" alt="user img" width="30">
+        </button>           
+      
+<div class="modal fade" id="contactModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+        <div class="signup-box text-center">
+    <from>
+    <h1 class="fw-bold mb-4">Sign Up</h1>
+
+    <div class="d-flex justify-content-between mb-4 px-1 ">
+      <h5 class="fw-normal">Already A Member?</h5>
+      <a href="log In">Log In</a>
+    </div>
+
+    <!-- Email -->
+    <div class="text-start mb-3">
+      <label>Email</label>
+      <input type="email" class="form-control">
+    </div>
+
+    <!-- Password -->
+    <div class="text-start mb-3">
+      <label>Password</label>
+      <input type="password" class="form-control">
+    </div>
+
+    <!-- I'm not a robot -->
+    <div class="robot-box text-start mb-4 d-flex align-items-center">
+      <div class="robot-check"></div>
+      <span>i’m not a robot</span>
+    </div>
+
+    <!-- Sign Up Button -->
+    <button class="btn signup-btn">
+        <a href="Sign Up">Sign Up</a></button>
+
+  </div>
+    </div>
+
+    </div>
+  </div>
+</div>
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999;">
+  <div id="successToast" class="toast hide" role="alert">
+    <div class="toast-header bg-success text-white">
+      <strong class="me-auto">Success</strong>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body">
+      Your message has been sent!
+    </div>
+    </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const toastElement = document.getElementById("successToast");
+    const toast = new bootstrap.Toast(toastElement);
+    toast.show();
+    const modal = bootstrap.Modal.getInstance(document.getElementById("contactModal"));
+    modal.hide();
+    e.target.reset();
+  });
+</script>
+</header>
+    
+
+
+    <!-- HERO SECTION -->
+   <div class="container-fluid p-0">
+  <div class="row g-0">
+
+    <!-- TEXT SECTION -->
+    <div class="col-lg-7 d-flex align-items-center hero-section">
+      <div>
+        <h1 class="fw-bold mb-4">Quality Bridal Makeup & Hair Styling Services</h1>
+        <p class="fs-5 mb-4">
+          Certified Professionals To Cater Your Bridal Makeup & Hairstyling Needs
+        </p>
+        <button class="quote-btn">
+          Request Quote >
+        </button>
+      </div>
+    </div>
+
+    <!-- IMAGE SECTION -->
+    <div class="col-lg-5">
+      <img src="face2-removebg-preview.png" class="hero-img" alt="face2-removebg-preview">
+    </div>
+
+  </div>
+</div>    
+        
+<section class="services-grid">
+
+    <!-- Bridal Makeup -->
+    <div class="service-box">
+        <h2>BRIDAL<br>MAKEUP</h2>
+        <a href="bridel1.jpeg" class="book-btn">BOOK NOW</a>
+    </div>
+
+    <div class="service-img">
+        <img src="bridel2.jpeg" alt="bridel2">
+    </div>
+
+    <!-- Party Makeup -->
+    <div class="service-box">
+        <h2>PARTY<br>MAKEUP</h2>
+        <a href="party.html" class="book-btn">BOOK NOW</a>
+    </div>
+
+    <div class="service-img">
+        <img src="party w2.jpg" alt="party w2">
+    </div>
+
+    <!-- Hair Styling -->
+    <div class="service-img">
+        <img src="hairst.jpg" alt="hairst">
+    </div>
+
+    <div class="service-box">
+        <h2>HAIR<br>STYLING</h2>
+        <a href="hairstyle.html" class="book-btn">BOOK NOW</a>
+    </div>
+
+    <!-- Saree Draping -->
+    <div class="service-img">
+        <img src="saree drap.jpg" alt="Saree drap">
+    </div>
+
+    <div class="service-box">
+        <h2>SAREE<br>DRAPING</h2>
+        <a href="saree.html" class="book-btn">BOOK NOW</a>
+    </div>
+
+</section>
+
+<section class="why-choose">
+    <div class="choose-container">
+
+        <!-- Left Image -->
+        <div class="choose-img">
+            <img src="makeover-removebg-preview.png" alt="makeover-removebg-preview">
+        </div>
+
+        <!-- Right Text Content -->
+        <div class="choose-text">
+            <h2>Why Choose Us ?</h2>
+            <ul>
+                <li>Industry Standard Quality Products</li>
+                <li>Bridal Makeup And Hairstyling Services Provided By  
+                    Friendly Certified Professionals With Advanced Techniques</li>
+                <li>Certified Bridal Makeup And Hairstyling Professionals  
+                    At Affordable Budgets</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section class="packages-section">
+
+    <!-- Left Decorative Image -->
+    <img src="bueaty_pr2-removebg-preview.png" class="pkg-left-img" alt="bueaty_pr2-removebg-preview">
+
+    <div class="packages-wrapper">
+
+        <!-- Luxury Package Card -->
+        <div class="package-card">
+            <h3>Bridal Makeup Luxury Package</h3>
+            <p class="pkg-sub">Indulge In Bridal Elegance. Experience Our Luxury Makeup Package!</p>
+            <hr>
+            <p class="pkg-time">8 Hr</p>
+            <p class="pkg-price">Rs 25000 Negotiable</p>
+            <button class="pkg-btn">Request To Book</button>
+        </div>
+
+        <!-- Premium Package Card -->
+        <div class="package-card">
+            <h3>Bridal Makeup Premium Package</h3>
+            <p class="pkg-sub">Indulge In Bridal Elegance. Experience Our Luxury Makeup Package!</p>
+            <hr>
+            <p class="pkg-time">6 Hr</p>
+            <p class="pkg-price">Rs 20000 Negotiable</p>
+            <button class="pkg-btn">Request To Book</button>
+        </div>
+
+    </div>
+
+    <!-- Right Decorative Image -->
+    <img src="bueaty_pr-removebg-preview.png" class="pkg-right-img" alt="bueaty_pr-removebg-preview">
+
+</section>
+<div class="testimonial-section">
+
+    <!-- Card 1 -->
+    <div class="card">
+        <h2>4.7</h2>
+        <div class="stars1">★★★★★</div>
+        <p class="title">Google Overall<br>Rating</p>
+        <h3 class="brand">Booking Myna</h3>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <div class="profile">
+            <div class="profile-icon">M</div>
+            <h3>Manoj Ponda</h3>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review">
+            Very Quick Response With <br> Good Artist
+        </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <div class="profile">
+            <div class="profile-icon">S</div>
+            <h3>Shanvi Sharav</h3>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review">
+            Very Quick Response With <br> Good Artist
+        </p>
+    </div>
+</div>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Portfolio</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+            <h3>Services</h3>
+            <ul>
+                <li>Mission</li>
+                <li>Integrations</li>
+                <li>Features</li>
+                <li>Pricing</li>
+                <li>Industries</li>
+            </ul>
+        </div>
+
+        <!-- Other Links -->
+        <div class="footer-col">
+            <h3>Other Links</h3>
+            <ul>
+                <li>Blog</li>
+                <li>Testimonials</li>
+                <li>Privacy Policy</li>
+                <li>Cancellation and Refund</li>
+                <li>Terms of Service</li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col">
+            <h3>Contact Info</h3>
+            <ul class="contact-info">
+                <li>
+                    <span class="icon">📍</span>
+                    8-2-686/DR/9, Banjara Hills, Hyderabad,<br> Telangana 500034
+                </li>
+                <li>
+                    <span class="icon">📞</span>
+                    +91-869-011-0011
+                </li>
+                <li>
+                    <span class="icon">✉️</span>
+                    bookingmyna@gmail.com
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <hr class="divider">
+
+    <!-- Bottom Row -->
+    <div class="footer-bottom">
+        <p>© 2008–2025 Makeover booking service. All Rights Reserved</p>
+
+        <div class="social-icons">
+            <span>📷</span>
+            <span>🐦</span>
+            <span>✖️</span>
+            <span>📘</span>
+        </div>
+    </div>
+
+</footer>
+
+
+</body>
+</html>

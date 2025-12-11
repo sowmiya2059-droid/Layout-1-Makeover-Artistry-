@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #4e2a4e;
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+/* SEARCH BOX */
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    padding: 10px 25px 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-box .search-icon {
+    position: absolute;
+    right: 10px;
+    top: 9px;
+    font-size: 18px;
+    color: #555;
+}
+.image-row {
+    width: 95%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Styling for all images */
+.image-row img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+footer {
+    background: #592b4d;
+    color: #f2e8ef;
+    padding: 50px 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-col h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer-col ul li:hover {
+    opacity: 0.7;
+}
+
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.icon {
+    font-size: 20px;
+    color:white;
+}
+
+.divider {
+    margin: 30px 0 20px;
+    border: 0;
+    height: 1px;
+    background: #ad92a3;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    font-size: 16px;
+}
+
+.social-icons span {
+    font-size: 22px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.social-icons span:hover {
+    opacity: 0.7;
+}
+</style>
+</head>
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="bueaty_lg2-removebg-preview.png" alt="bueaty_lg2-removebg-preview">
+        </div>
+
+        <nav class="nav-links">
+            <a href="ly.html"></a>
+        <ul>
+            <a href="Home.html">Home</a>
+            <a href="Services.html">Services</a>
+            <a href="Portfolio.html">Portfolio</a>
+            <a href="About Us.html">About Us</a>
+            <a href="Contact.html">Contact</a>
+        </ul>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search" />
+            <span class="search-icon">&#128269;</span>
+        </div>
+    </header>
+    <section class="image-row">
+
+    <img src="bridel2.jpeg" alt="bridel2">
+
+    <img src="bridel3.jpeg" alt="bridel3">
+
+    <img src="face1-removebg-preview.png" alt="face1-removebg-preview">
+
+    <img src="bridel5.jpg" alt="bridel5">
+
+    <img src="bridel6.jpg" alt="bridel6">
+
+    <img src="party w2.jpg" alt="party w2">
+
+    <img src="hairst2-removebg-preview.png" alt="hairst2-removebg-preview">
+
+    <img src="hairst.jpg" alt="hairst">
+
+    <img src="hair brid.jpg" alt="hair brid">
+
+    <img src="party w.jpg" alt="party w">
+
+    <img src="party ma1.jpg" alt="party ma1">
+
+    <img src="party saree.jpg" alt="party saree">
+
+    <img src="chudi.jpg" alt="chudi">
+
+    <img src="chudi2.jpg" alt="chudi">
+
+    <img src="bride new.jpg" alt="bride new">
+
+</section>
+    
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Portfolio</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+            <h3>Services</h3>
+            <ul>
+                <li>Mission</li>
+                <li>Integrations</li>
+                <li>Features</li>
+                <li>Pricing</li>
+                <li>Industries</li>
+            </ul>
+        </div>
+
+        <!-- Other Links -->
+        <div class="footer-col">
+            <h3>Other Links</h3>
+            <ul>
+                <li>Blog</li>
+                <li>Testimonials</li>
+                <li>Privacy Policy</li>
+                <li>Cancellation and Refund</li>
+                <li>Terms of Service</li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col">
+            <h3>Contact Info</h3>
+            <ul class="contact-info">
+                <li>
+                    <span class="icon">📍</span>
+                    8-2-686/DR/9, Banjara Hills, Hyderabad,<br> Telangana 500034
+                </li>
+                <li>
+                    <span class="icon">📞</span>
+                    +91-869-011-0011
+                </li>
+                <li>
+                    <span class="icon">✉️</span>
+                    bookingmyna@gmail.com
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <hr class="divider">
+
+    <!-- Bottom Row -->
+    <div class="footer-bottom">
+        <p>© 2008–2025 Makeover booking service. All Rights Reserved</p>
+
+        <div class="social-icons">
+            <span>📷</span>
+            <span>🐦</span>
+            <span>✖️</span>
+            <span>📘</span>
+        </div>
+    </div>
+
+</footer>
